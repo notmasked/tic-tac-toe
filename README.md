@@ -1,6 +1,6 @@
 # Tic Tac Toe
 
-A simple command-line Tic Tac Toe game written in Python for two players. This project was built to practice Python fundamentals such as functions, lists, loops, conditionals, and user input handling.
+A simple terminal game of Tic Tac Toe made in Python. This is a practice project nothing else.
 
 ## Features
 
